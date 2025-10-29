@@ -34,9 +34,9 @@ A simple recipe finder app that helps you discover delicious recipes using ingre
 
 ### Run the app
 
-```
-npm run dev
-```
+   ```
+   npm run dev
+   ```
 
 Then open your browser and go to the address shown in your terminal (usually <http://localhost:5173>)
 
